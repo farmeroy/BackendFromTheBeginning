@@ -1,0 +1,7 @@
+# Go build output
+main
+bin/
+
+# Downloaded responses
+index.html
+/parallel-download/affirm
